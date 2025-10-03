@@ -1,8 +1,3 @@
-import out.audit;
-import src.AuditService;
-import src.FileLogger;  
-import src.Logger;
-
 public class App {
     public static void main(String[] args) throws Exception {
         System.out.println("exercise 1");
